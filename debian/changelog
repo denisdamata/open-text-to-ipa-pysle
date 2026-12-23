@@ -1,0 +1,9 @@
+text2ipa (1.0.0-1) unstable; urgency=medium
+
+  * Initial release of text2ipa
+  * Offline English to IPA transcription using PySLE and ISLEdict
+  * Tkinter-based GUI with side-by-side text and transcription panels
+  * Supports word-by-word and continuous transcription modes
+  * Syllable division and stress marking features
+
+ -- Denis da Mata <denisdamata@protonmail.com>  Mon, 23 Dec 2024 16:20:00 -0300

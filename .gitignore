@@ -1,3 +1,22 @@
 PROJECT.md
+
+# Python
 __pycache__/
 *.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Debian build artifacts
+debian/text2ipa/
+debian/.debhelper/
+debian/debhelper-build-stamp
+debian/files
+debian/*.substvars
+debian/*.debhelper.log
+
+# Built packages (usually land in parent dir, but just in case)
+*.deb
+*.buildinfo
+*.changes
+debian/*.debhelper

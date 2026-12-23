@@ -1,0 +1,22 @@
+Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0
+Source: https://github.com/denisdamata/open-text-to-ipa-pysle
+
+Files: *
+Copyright: 2024 Denis da Mata <denisdamata@protonmail.com>
+
+License: MIT
+ This software is licensed under the MIT License.
+ See https://github.com/denisdamata/open-text-to-ipa-pysle for full license text.
+
+Files: isle_dictionary.py
+License: MIT (bundled with PySLE, Mark Hasegawa-Johnson, 2016)
+ This module is part of the PySLE library (https://github.com/timmahrt/pysle),
+ which is licensed under the MIT License.
+
+Files: debian-package/DEBIAN/*
+License: MIT
+
+Comment: This package embeds Python source files from the open-text-to-ipa-pysle
+project. The main application code is original work by Denis da Mata. The PySLE
+phonetic engine (isle_dictionary.py) is bundled with permission and uses ISLEdict
+data under its own license terms.

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=text2ipa
+Comment=Transcribe text to IPA with syllabic division and stress marks
+Exec=text2ipa
+Icon=icon
+Terminal=false
+Categories=Utility;

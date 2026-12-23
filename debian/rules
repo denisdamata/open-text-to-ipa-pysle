@@ -1,0 +1,9 @@
+#!/usr/bin/make -f
+%:
+	dh $@ --with python-virtualenv
+
+override_dh_auto_configure:
+
+override_dh_virtualenv:
+	dh_virtualenv --upgrade-pip
+	cp icon.png debian/text2ipa/opt/venvs/text2ipa/lib/python*/site-packages/
