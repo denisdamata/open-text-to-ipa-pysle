@@ -1,17 +1,17 @@
 Source: text2ipa
-Section: utils
+Section: education
 Priority: optional
 Maintainer: Denis da Mata <denisdamata@protonmail.com>
-Build-Depends: debhelper-compat (= 13), dh-virtualenv (>= 1.0), python3, python3-setuptools, python3-pip, python3-dev, libffi-dev
-Standards-Version: 4.6.0
+Build-Depends: debhelper-compat (= 13), dh-virtualenv (>= 1.0), python3, python3-setuptools, python3-pip
+Standards-Version: 4.7.4
+Homepage: https://github.com/denisdamata/open-text-to-ipa-pysle
 
 Package: text2ipa
 Architecture: all
 Depends: ${misc:Depends}, python3, python3-tk
-Homepage: https://github.com/denisdamata/open-text-to-ipa-pysle
 Description: Transcribe text to IPA with syllabic division and stress marks
  Transcribes entire texts into IPA with syllabic division and indication of
  the stressed syllable, combining everything into a single text to assist
  with reading. Uses PySLE and ISLEdict data for offline transcription. The
  interface is built with Tkinter, works offline after installation, and
- supports word-by-word or continuous transcription modes.
+ supports word-by-word or transcription only modes.
