@@ -7,3 +7,6 @@ override_dh_auto_configure:
 override_dh_virtualenv:
 	dh_virtualenv --upgrade-pip
 	cp icon.png debian/text2ipa/opt/venvs/text2ipa/lib/python*/site-packages/
+	find debian/text2ipa -name "__pycache__" -type d -exec rm -rf {} +
+	find debian/text2ipa -name ".gitignore" -delete
+	find debian/text2ipa -name ".coverage" -delete

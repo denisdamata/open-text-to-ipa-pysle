@@ -7,10 +7,11 @@ Standards-Version: 4.6.0
 
 Package: text2ipa
 Architecture: all
-Depends: ${misc:Depends}, python3-tk
+Depends: ${misc:Depends}, python3, python3-tk
 Homepage: https://github.com/denisdamata/open-text-to-ipa-pysle
-Description: Transcribes entire texts into IPA "with syllabic division and indication of the stressed syllable" and combines/merges everything into a single text to assist with reading.
- This application uses the PySLE Python library (MIT license, Mark Hasegawa-Johnson)
- to perform offline phonetic transcriptions using ISLEdict data. The interface is
- built with native Tkinter, requires no graphical dependencies beyond what's standard
- on Linux, and works entirely offline after installation.
+Description: Transcribe text to IPA with syllabic division and stress marks
+ Transcribes entire texts into IPA with syllabic division and indication of
+ the stressed syllable, combining everything into a single text to assist
+ with reading. Uses PySLE and ISLEdict data for offline transcription. The
+ interface is built with Tkinter, works offline after installation, and
+ supports word-by-word or continuous transcription modes.

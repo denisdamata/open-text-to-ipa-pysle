@@ -1,6 +1,6 @@
 text2ipa (1.0.0-1) unstable; urgency=medium
 
-  * Initial release of text2ipa
+  * Initial release (Closes: #1158902)
   * Offline English to IPA transcription using PySLE and ISLEdict
   * Tkinter-based GUI with side-by-side text and transcription panels
   * Supports word-by-word and continuous transcription modes
