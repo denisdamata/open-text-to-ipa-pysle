@@ -5,6 +5,8 @@ Maintainer: Denis da Mata <denisdamata@protonmail.com>
 Build-Depends: debhelper-compat (= 13), dh-virtualenv (>= 1.0), python3, python3-setuptools, python3-pip
 Standards-Version: 4.7.4
 Homepage: https://github.com/denisdamata/open-text-to-ipa-pysle
+Vcs-Git: https://github.com/denisdamata/open-text-to-ipa-pysle.git
+Vcs-Browser: https://github.com/denisdamata/open-text-to-ipa-pysle
 
 Package: text2ipa
 Architecture: all
